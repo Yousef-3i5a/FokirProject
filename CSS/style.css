@@ -1,0 +1,300 @@
+/*-------------global style----------------*/
+body{
+    margin: 0;
+}
+.clr-fix{
+    clear: both;
+}
+*{
+    box-sizing: border-box;
+}
+/*-------------start nav----------------*/
+.nav{
+    background-color:rgba(41, 41, 41, .5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    overflow: auto;
+    z-index: 5;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+.logo{
+    color: deeppink;
+    float: left;
+    position: relative;
+    left: 15px;
+
+}
+.logo a{
+    font-weight: bolder;
+    font-size: 15px;
+    color: deeppink;
+    text-decoration: none;
+}
+.nav-li ul li{
+    list-style-type: none;
+    float: left;
+    padding-left: 15px;
+    width:14.2% ;
+}
+.fix{
+    margin-top:-10px;
+
+}
+.nav-li{
+    
+      float: right;
+    position: absolute;
+    right: 0;
+    top: 0;
+    text-align: center;
+    margin-bottom: 10px;
+    width: 90%;
+    display: block;
+}
+.nav-li a{
+    color: deeppink;
+    text-decoration: none;
+    font-size: 10px;
+}
+.nav-li a:hover{
+    color:rgb(255, 255, 255);
+}
+/*-------------end nav----------------*/
+/*-------------start services----------------*/
+.service{
+    width: 100%;
+    background-color: #8b8b8b;
+    text-align: center;
+    padding: 100px 0;
+}
+.h1{
+    padding-top: 60px;
+    font-weight: 800;
+    width: fit-content;
+    margin: auto;
+    position: relative;
+}
+.h1::after{
+    content:'' ;
+    width:50% ;
+    height:3px;
+    position:absolute;
+    left: 25%;
+    bottom:-10% ;
+    background-color: deeppink;
+}
+.h1::before{
+    content:'';
+    width:25% ;
+    height:10px;
+    position:absolute;
+    left: 37%;
+    bottom:-13% ;
+    border-top: 1px deeppink solid;
+    border-bottom: 1px deeppink solid;
+}
+.ser-size{
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+.ser-items{
+    width: 20%;
+    float: left;
+    background-color: #8b8b8b;
+    margin-left: 3%;
+    padding: 0 5px;
+    transition: transform 1s;
+
+}
+.ser-items:hover{
+    background-color: rgb(51, 51, 51);
+    color: deeppink ;
+    border-radius: 20px 0;
+    color: rgb(223, 219, 219);
+    transform: scaleY(1.5);
+}
+/*-------------end services----------------*/
+/*-------------start protoflio----------------*/
+.proto{
+    background-color: white;
+    text-align: center;
+    padding: 100px 0;
+    margin: auto;
+    position: relative;
+    z-index: 55;
+/* opacity: .25; */
+}
+.proto h1{
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    padding-bottom: 10px;
+    font-size: 40px;
+    font-weight: 800;
+}
+.proto h1::after{
+    content:'' ;
+    width:50% ;
+    height:3px;
+    position:absolute;
+    left: 25%;
+    bottom:-10% ;
+    background-color: red;
+}
+.proto h1::before{
+    content:'';
+    width:25% ;
+    height:10px;
+    position:absolute;
+    left: 37%;
+    bottom:-16% ;
+    border-top: 1px red solid;
+    border-bottom: 1px red solid;
+}
+.proto-lists{
+    text-align: center;
+    width: 100%;
+    margin: 50px 0;
+}
+.list{
+    width: 50%;
+    margin: auto;
+}
+.list ul{
+    list-style-type: none;
+}
+.list ul li{
+    width: 25%;
+    float: left;
+}
+.list ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bolder;
+} 
+.proto-imgs{
+    width: 80%;
+    margin: auto;
+}
+.imgs{
+    width: 30%;
+    margin-left: 3%;
+    margin-bottom: 3%;
+    float: left;
+}
+.hov{
+    width: 100%;
+}
+/*-------------end protoflio----------------*/
+/*-------------start counter----------------*/
+.count{
+    width: 100%;
+    padding-top: 40px;
+    background-color: #f1f1f1;
+    text-align: center;
+    position: relative;
+    z-index: 56;
+}
+.count-item{
+    width: 65%;
+    padding-top: 25px;
+    margin: auto;
+}
+.count-sec{
+    float: left;
+    width: 25%;
+    font-size: 25px;
+    font-weight: bolder;
+
+}
+.count-img{
+    width:25%;
+}
+/*-------------start feedback----------------*/
+.feed{
+    background-color: white;
+    text-align: center;
+    position: relative;
+    z-index: 57;
+    padding-top: 75px;
+}
+.feed-sec{
+    width: 80%;
+    margin: auto;
+}
+.feed-hov{
+    font-weight: 800;
+    font-size: 40px;
+    color: rgb(51, 51, 51);
+    position: relative;
+    width: fit-content;
+    margin: auto;
+    margin-bottom:25px ;
+}
+.feed-hov::after{
+    content:'' ;
+    width:50% ;
+    height:3px;
+    position:absolute;
+    left: 25%;
+    bottom:-10% ;
+    background-color: red;
+}
+.feed-hov::before{
+    content:'';
+    width:25% ;
+    height:10px;
+    position:absolute;
+    left: 37%;
+    bottom: -15%; ;
+    border-top: 1px red solid;
+    border-bottom: 1px red solid;
+}
+.feed-sec1{
+    width: 50%;
+    background-color: #f1f1f1 ;
+    position: relative;
+    border-radius: 7px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 7px;
+}
+.item-photo{
+    width: 30%;
+    float: left;
+    padding-right: 20px;
+    position: relative;
+    z-index: 333;
+}
+.item-photo img{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+}
+.triangle{
+    border: 100px solid red;
+    border-color: rgb(255, 48, 91) transparent transparent rgb(255, 48, 91);
+    position: absolute;
+    top: -16%;
+    left: -55%;
+    border-radius: 7px 0 0 0;
+    z-index: 33;
+}
+.item-contnt{
+    width: 70%;
+    float: left;
+    position: relative;
+}
+.item-contnt h3{
+    color: rgb(51, 51, 51);
+    font-weight: 600;
+    font-size: 24px;
+}
+.item-contnt p{
+    margin-bottom: 10px;
+    color: gray;
+}
